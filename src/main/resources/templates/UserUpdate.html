@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+	<center><h2>Update User Details</h2>
+	
+	<form action="updateuser" method="post">
+	
+	<input type="hidden" name="useremailid" th:value="${userinfo.useremailid}"><br>
+	
+	<input type="text" name="username"         th:value="${userinfo.username}"><br>
+	<input type="text" name="userpassword" 	   th:value="${userinfo.userpassword}"><br>
+	<input type="text" name="usermobilenumber" th:value="${userinfo.usermobilenumber}"><br>
+	<input type="text" name="address"     	   th:value="${userinfo.address}"><br>
+	<input type="text" name="gender"       	   th:value="${userinfo.gender}"><br>
+	<input type="Submit" value="Update">
+	</form>
+	</center>
+</body>
+</html>

@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+	<center><h2>User Registration Page</h2>
+	 
+	<form action="registration">
+	
+	<input placeholder="Enter User Name"   	   	 name="username"><br>
+	<input placeholder="Enter User EmailId"   	 name="useremailid"><br>
+	<input placeholder="Enter User Password"  	 name="userpassword"><br>
+	<input placeholder="Enter User MobileNumber" name="usermobilenumber"><br>
+	<input placeholder="Enter User Address" 	 name="address"><br>
+	<input placeholder="Enter User Gender" 		 name="gender"><br>
+	<input type="Submit"><br>
+	</form>
+	
+	<h1 style="color: red" th:text="${exceptionmsg}"></h1>
+	</center>
+</body>
+</html>

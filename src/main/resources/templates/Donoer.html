@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+	<center><h2>Do you want To Donate Or Need Blood</h2>
+	
+	<form action="readyToDonate">
+	<input type="hidden" name="emailid" th:value="${loggedInUser.useremailid}">
+	<button>Ready To Donate</button>
+	</form>
+	
+	<form action="needBlood">
+	<button>Need Blood</button>
+	</form>
+	</center>
+</body>
+</html>

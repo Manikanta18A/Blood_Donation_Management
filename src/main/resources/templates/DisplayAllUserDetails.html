@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-SgOJa3DmI69IUzQ2PVdRZhwQ+dy64/BUtbMJw1MZ8t5HZApcHrRKUc4W0kG879m7" crossorigin="anonymous">
+</style>
+<body>
+	<center><h2>All User Details</h2>
+	
+	<form action="getByName">
+	
+	<input placeholder="Seach By User Name" name="username">
+	<input type="Submit">
+	</form>
+	
+	<form action="getByGender">
+	<input placeholder="Seach By User Gender" name="gender">
+	<input type="Submit">
+	</form>
+	
+	<form action="filteruser">
+	<input placeholder="Seach By Name or Gender Or Gender Or EmailID or Password Or Address" name="usernameorgenderoruseremailidoruserpasswordoraddress">
+	<input type="Submit">
+	</form>
+	
+	<table class="table table-dark table-borderless">
+	<tr>
+	<th>User Name</th>
+	<th>User EmailID</th>
+	<th>User Password</th>
+	<th>User MobileNumber</th>
+	<th>User Adress</th>
+	<th>User Gender</th>
+	<th></th>
+	<th></th>
+	</tr>
+	
+	<tr th:each="userInfo:${alluserDetails}">
+	<td th:text="${userInfo.username}"></td>
+	<td th:text="${userInfo.useremailid}"></td>
+	<td th:text="${userInfo.userpassword}"></td>
+	<td th:text="${userInfo.usermobilenumber}"></td>
+	<td th:text="${userInfo.address}"></td>
+	<td th:text="${userInfo.gender}"></td>
+	
+	<td><form action="userUpdate">
+    <input type="hidden" name="useremailid" th:value="${userInfo.useremailid}">
+    <input type="submit" value="Update">
+	</form>
+	</td>
+	
+	<td><form action="deleteUser">
+	<input th:value="${userInfo.useremailid}" hidden="true" name="useremailid">
+	<input type="Submit" value="Delete">
+	</form>
+	</td>
+	</tr>
+	</table>
+	</center>
+	
+</body>
+</html>

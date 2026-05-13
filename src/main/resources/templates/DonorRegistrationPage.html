@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+	<center><h2>Donor Registration Page</h2>
+	
+	<form action="donorRegistration">
+	
+	<input type="text" placeholder="Enter Doner Name"         name="name"          th:value=${userDetails.username} readonly="readonly"><br>
+	<input type="text" placeholder="Enter Doner EmailId"      name="emailid" 	   th:value=${userDetails.useremailid} readonly="readonly"><br>
+	<input type="text" placeholder="Enter Doner MobileNumber" name="mobilenumber"  th:value=${userDetails.usermobilenumber} readonly="readonly"><br>
+	<input type="text" placeholder="Enter Doner Address"      name="address"	   th:value=${userDetails.address} readonly="readonly"><br>
+	<input type="text" placeholder="Enter Doner Gender"       name="gender"		   th:value=${userDetails.gender} readonly="readonly"><br>
+	<input type="text" placeholder="Enter Doner Age"          name="age"		   ><br>
+	<input type="text" placeholder="Enter Doner BloodGroup"   name="bloodgroup"	   ><br>
+	<input type="Submit"><br>
+	</form>
+	
+	<!--<form action="thankyouPage">
+	</form>
+	-->
+	
+	
+	<h1 style="color:red" th:text="${exceptionmsg}"></h1>
+	</center>
+</body>
+</html>
